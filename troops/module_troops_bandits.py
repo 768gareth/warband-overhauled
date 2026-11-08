@@ -1,5 +1,5 @@
 from troops.module_troops_constants import *
-from header_troops import *
+from headers.header_troops import *
 from ID_factions import *
 from ID_items import *
 from ID_scenes import *

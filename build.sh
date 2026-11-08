@@ -33,6 +33,8 @@ python2 process_global_variables_unused.py
 python2 process_postfx.py
 
 rm -f ./*.pyc
+rm -f ./troops/*.pyc
+rm -f ./headers/*.pyc
 
 echo
 echo "______________________________"

@@ -1,7 +1,7 @@
-from header_common import *
-from header_items import *
-from header_troops import *
-from header_skills import *
+from headers.header_common import *
+from headers.header_items import *
+from headers.header_troops import *
+from headers.header_skills import *
 
 def wp(x):
   n = 0

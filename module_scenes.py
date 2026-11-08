@@ -1,7 +1,7 @@
-from header_common import *
-from header_operations import *
-from header_triggers import *
-from header_scenes import *
+from headers.header_common import *
+from headers.header_operations import *
+from headers.header_triggers import *
+from headers.header_scenes import *
 from module_constants import *
 
 ####################################################################################################################

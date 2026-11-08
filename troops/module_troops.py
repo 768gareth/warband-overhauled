@@ -1,9 +1,9 @@
 import random
 
-from header_common import *
-from header_items import *
-from header_troops import *
-from header_skills import *
+from headers.header_common import *
+from headers.header_items import *
+from headers.header_troops import *
+from headers.header_skills import *
 from troops.module_troops_core import core_troops
 from troops.module_troops_kingdoms import kingdom_troops
 from troops.module_troops_bandits import bandit_troops

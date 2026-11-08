@@ -1,10 +1,10 @@
-from header_common import *
-from header_operations import *
-from header_parties import *
-from header_items import *
-from header_skills import *
-from header_triggers import *
-from header_troops import *
+from headers.header_common import *
+from headers.header_operations import *
+from headers.header_parties import *
+from headers.header_items import *
+from headers.header_skills import *
+from headers.header_triggers import *
+from headers.header_troops import *
 
 from module_constants import *
 

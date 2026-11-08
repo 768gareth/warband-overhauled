@@ -1,4 +1,4 @@
-from header_music import *
+from headers.header_music import *
 ####################################################################################################################
 #  Each track record contains the following fields:
 #  1) Track id: used for referencing tracks.

@@ -1,5 +1,5 @@
 from troops.module_troops_constants import *
-from header_troops import *
+from headers.header_troops import *
 from ID_factions import *
 from ID_items import *
 from ID_scenes import *
@@ -282,10 +282,10 @@ core_troops = [
   ["tavern_traveler_10","Traveller","Traveller",tf_hero|tf_randomize_face, 0, reserved, fac_commoners,[itm_leather_jacket,itm_hide_boots],def_attrib|level(5),wp(20),knows_common,merchant_face_1,merchant_face_2],
 
 # Tavern traveler.
-  ["tavern_bookseller_1","Marco (Book Merchant)","Book_Merchant",tf_hero|tf_is_merchant|tf_randomize_face, 0, reserved, fac_commoners,[itm_fur_coat,itm_hide_boots,
+  ["tavern_bookseller_1","Marco the Book Merchant","Book_Merchant",tf_hero|tf_is_merchant|tf_randomize_face, 0, reserved, fac_commoners,[itm_fur_coat,itm_hide_boots,
                itm_book_tactics, itm_book_persuasion, itm_book_wound_treatment_reference, itm_book_leadership, 
                itm_book_intelligence, itm_book_training_reference, itm_book_surgery_reference, itm_book_leadership_2],def_attrib|level(5),wp(20),knows_common,merchant_face_1,merchant_face_2],
-  ["tavern_bookseller_2","Dylen (Book Merchant)","Book_Merchant",tf_hero|tf_is_merchant|tf_randomize_face, 0, reserved, fac_commoners,[itm_fur_coat,itm_hide_boots,
+  ["tavern_bookseller_2","Edwin the Book Merchant","Book_Merchant",tf_hero|tf_is_merchant|tf_randomize_face, 0, reserved, fac_commoners,[itm_fur_coat,itm_hide_boots,
                itm_book_wound_treatment_reference, itm_book_leadership, itm_book_intelligence, itm_book_trade, 
                itm_book_engineering, itm_book_weapon_mastery],def_attrib|level(5),wp(20),knows_common,merchant_face_1, merchant_face_2],
 

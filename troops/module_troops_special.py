@@ -1,5 +1,5 @@
 from troops.module_troops_constants import *
-from header_troops import *
+from headers.header_troops import *
 from ID_factions import *
 from ID_items import *
 from ID_scenes import *
@@ -60,4 +60,52 @@ special_troops = [
   ["sarranid_village_walker_2","Sarranid Villager","Sarranid Villagers",tf_female|tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet,0,0,fac_commoners,
    [itm_sarranid_common_dress, itm_sarranid_common_dress_b, itm_blue_hose, itm_sarranid_head_cloth, itm_wimple_a],
    def_attrib|level(2),wp(40),knows_common,woman_face_1,woman_face_2],
+
+
+  # KINGDOM COURT VISITORS/COURTIERS
+  # Kingdom of Swadia
+  ["swadian_court_nobleman","Swadian Nobleman","Swadian Noblemen",tf_guarantee_boots|tf_guarantee_armor,0,0,fac_commoners,
+   [itm_leather_boots, itm_hide_boots, itm_rich_outfit, itm_nobleman_outfit],
+   def_attrib|level(1),wp(50),knows_common,swadian_face_younger_1, swadian_face_older_2],
+
+  ["swadian_court_noblewoman","Swadian Noblewoman","Swadian Noblewomen",tf_female|tf_guarantee_boots|tf_guarantee_armor,0,0,fac_commoners,
+   [itm_woolen_hose, itm_lady_dress_ruby, itm_lady_dress_blue, itm_lady_dress_green, itm_wimple_a, itm_turret_hat_blue, itm_turret_hat_ruby, itm_turret_hat_green],
+   def_attrib|level(1),wp(50),knows_common,swadian_woman_face_1,swadian_woman_face_2],
+
+  # Kingdom of Vaegirs
+  ["vaegir_court_nobleman","Vaegir Nobleman","Vaegir Noblemen",tf_guarantee_boots|tf_guarantee_armor,0,0,fac_commoners,
+   [itm_leather_boots, itm_hide_boots, itm_tabard, itm_gambeson],
+   def_attrib|level(1),wp(50),knows_common,vaegir_face_younger_1, vaegir_face_older_2],
+
+  ["vaegir_court_noblewoman","Vaegir Noblewoman","Vaegir Noblewomen",tf_female|tf_guarantee_boots|tf_guarantee_armor,0,0,fac_commoners,
+   [itm_woolen_hose, itm_lady_dress_ruby, itm_lady_dress_blue, itm_lady_dress_green, itm_wimple_a, itm_wimple_with_veil],
+   def_attrib|level(1),wp(50),knows_common,woman_face_1,woman_face_2],
+
+  # Khergit Khanate
+  ["khergit_court_elder","Khergit Clan Elder","Khergit Clan Elders",tf_guarantee_boots|tf_guarantee_armor,0,0,fac_commoners,
+   [itm_leather_boots, itm_hide_boots, itm_leather_armor, itm_leather_jerkin, itm_padded_leather, itm_leather_gloves],
+   def_attrib|level(1),wp(50),knows_common,khergit_face_old_1, khergit_face_older_2],
+
+  # Kingdom of Nords
+  ["nord_court_skald","Nord Court Skald","Nord Court Skald",tf_guarantee_boots|tf_guarantee_armor,0,0,fac_commoners,
+   [itm_leather_boots, itm_hide_boots, itm_blue_tunic, itm_lyre, itm_lute],
+   def_attrib|level(1),wp(50),knows_common,nord_face_middle_1, nord_face_old_2],
+
+  # Kingdom of Rhodoks
+  ["rhodok_court_chieftain","Rhodok Clan Chieftain","Rhodok Clan Chieftains",tf_guarantee_boots|tf_guarantee_armor,0,0,fac_commoners,
+   [itm_leather_boots, itm_hide_boots, itm_leather_armor, itm_leather_jerkin, itm_padded_leather, itm_leather_gloves],
+   def_attrib|level(1),wp(50),knows_common,rhodok_face_old_1, rhodok_face_older_2],
+
+  # Sarranid Sultanate
+  ["sarranid_court_eunuch","Sarranid Court Eunuch","Sarranid Court Eunuchs",tf_guarantee_boots|tf_guarantee_armor,0,0,fac_commoners,
+   [itm_leather_boots, itm_hide_boots, itm_rich_outfit],
+   def_attrib|level(1),wp(50),knows_common,khergit_face_young_1, khergit_face_older_2],
+
+  # Miscellaneous court visitors
+  ["misc_court_wealthy_merchant","Wealthy Merchant","Wealthy Merchants",tf_guarantee_boots|tf_guarantee_armor,0,0,fac_commoners,
+   [itm_leather_boots, itm_hide_boots, itm_rich_outfit, itm_nobleman_outfit],
+   def_attrib|level(1),wp(50),knows_common,man_face_middle_1, man_face_old_2],
+
+  
+
 ]

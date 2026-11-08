@@ -1,8 +1,8 @@
 from module_constants import *
 from ID_factions import *
-from header_items import  *
-from header_operations import *
-from header_triggers import *
+from headers.header_items import  *
+from headers.header_operations import *
+from headers.header_triggers import *
 
 ####################################################################################################################
 #  Each item record contains the following fields:

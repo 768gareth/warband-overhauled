@@ -1,11 +1,11 @@
-from header_common import *
-from header_operations import *
-from header_parties import *
-from header_items import *
-from header_skills import *
-from header_triggers import *
-from header_troops import *
-from header_music import *
+from headers.header_common import *
+from headers.header_operations import *
+from headers.header_parties import *
+from headers.header_items import *
+from headers.header_skills import *
+from headers.header_triggers import *
+from headers.header_troops import *
+from headers.header_music import *
 
 from module_constants import *
 
@@ -2970,11 +2970,11 @@ simple_triggers = [
        (try_begin),
          (eq, "$g_player_reading_book", "itm_book_tactics"),
          (troop_raise_skill, "trp_player", "skl_tactics", 1),
-         (str_store_string, s2, "@ The legions of the Calradic Empire invented and refined many of the military tactics used in Calradia today, from the use of cavalry in field battles, to the introduction of the crossbow as a weapon of war. to the Your tactics skill has increased by 1."),
+         (str_store_string, s2, "@ One of the greatest advantages held by the Calradic Empire over their enemies was their mastery of battle tactics. Many of their tactics and traditional armaments are still used in Calradia today.^^Your tactics skill has increased by 1."),
        (else_try),
          (eq, "$g_player_reading_book", "itm_book_persuasion"),
          (troop_raise_skill, "trp_player", "skl_persuasion", 1),
-         (str_store_string, s2, "@ When it comes to convincing others of your point of view, it helps to  Your persuasion skill has increased by 1."),
+         (str_store_string, s2, "@ When it comes to convincing others of your point of view, it helps to understand how to communicate it first. A wise speaker must learn not only what to say, but when and how to say it.^^Your persuasion skill has increased by 1."),
        (else_try),
         (eq, "$g_player_reading_book", "itm_book_persuasion_2"), # Manners of Good Conduct
         (troop_raise_skill, "trp_player", "skl_persuasion", 1),
@@ -2982,39 +2982,39 @@ simple_triggers = [
        (else_try),
         (eq, "$g_player_reading_book", "itm_book_persuasion_3"), # Lineages of Calradia
         (troop_raise_skill, "trp_player", "skl_persuasion", 1),
-        (str_store_string, s2, "@ From the minor nobility to the great lords of castle and town, and the kings who lay claim to it all, knowing the histories of Calradia's ruling families will serve you well.^^Your persuasion skill has increased by 1."),
+        (str_store_string, s2, "@ From the minor nobility and the lords of castles and towns, to the rulers who lay claim to all of Calradia itself, knowing the histories of Calradia's ruling families will serve you well in diplomacy.^^Your persuasion skill has increased by 1."),
        (else_try),
          (eq, "$g_player_reading_book", "itm_book_leadership"), # Life of Alixenus the Great
          (troop_raise_skill, "trp_player", "skl_leadership", 1),
-         (str_store_string, s2, "@ Alixenus the Great is widely regarded as one of the finest military commanders in the history of the Calradic Empire. He is renowned for leading the Empire's legions during numerous successful campaigns along Calradia's eastern frontier.^^Your leadership skill has increased by 1."),
+         (str_store_string, s2, "@ Alixenus the Great is widely regarded as one of the finest military commanders in the history of the Calradic Empire. He is renowned for leading the Empire's legions during several successful campaigns along Calradia's eastern frontier.^^Your leadership skill has increased by 1."),
         (else_try),
          (eq, "$g_player_reading_book", "itm_book_leadership_2"), # Rise of the Calradic Empire
          (troop_raise_skill, "trp_player", "skl_leadership", 1),
-         (str_store_string, s2, "@ The foundations of the Calradic Empire can be traced back to the efforts of Calradios the Great, who conquered much of the land now known as Calradia through his extraordinary skill in both warfare and diplomacy.^^Your leadership skill has increased by 1."),
+         (str_store_string, s2, "@ The foundations of the Calradic Empire can be traced back to the efforts of Calradios the Great, who conquered much of the land now known as Calradia through his extraordinary skill in both warfare and diplomacy. Perhaps you might follow in his footsteps?^^Your leadership skill has increased by 1."),
        (else_try),
          (eq, "$g_player_reading_book", "itm_book_intelligence"), # Essays on Logic
          (troop_raise_attribute, "trp_player", ca_intelligence, 1),
-         (str_store_string, s2, "@ Your intelligence has increased by 1."),
+         (str_store_string, s2, "@ The capacity for thought and reasoning is often considered the basis of an intelligent, thinking creature. Unfortunately for Calradia, such a thing seems to be increasingly rare these days.^^Your intelligence has increased by 1."),
         (else_try),
          (eq, "$g_player_reading_book", "itm_book_intelligence_2"), # Natural History of Calradia
          (troop_raise_attribute, "trp_player", ca_intelligence, 1),
-         (str_store_string, s2, "@ From the frigid boreal forests of the Vaegirs, to the vast and unforgiving desert of the Sarranids, the land of Calradia is home to a spectacular variety of flora and fauna.^^Your intelligence has increased by 1."),
+         (str_store_string, s2, "@ From the frigid boreal forests of the Vaegirs, to the vast and unforgiving desert of the Sarranids, the land of Calradia is home to a spectacular variety of flora and fauna. Understanding their nature will help you understand the world around you.^^Your intelligence has increased by 1."),
         (else_try),
          (eq, "$g_player_reading_book", "itm_book_intelligence_3"), # Emperors' Legacy
          (troop_raise_attribute, "trp_player", ca_intelligence, 1),
-         (str_store_string, s2, "@ Though the Calradic Empire is long dead, the remnants of their efforts remain in use. Trade caravans and other travellers walk upon the paved roads laid down by the Calradic legions centuries ago, and the bridges they built provide safe passage over the rivers and valleys.^^Your intelligence has increased by 1."),
+         (str_store_string, s2, "@ Though the Calradic Empire is long dead, the remnants of their efforts remain in use. Travellers walk upon the paved roads laid down by the Calradic legions centuries ago, and the bridges they built provide safe passage over the rivers and valleys.^^Your intelligence has increased by 1."),
        (else_try),
          (eq, "$g_player_reading_book", "itm_book_trade"),
          (troop_raise_skill, "trp_player", "skl_trade", 1),
-         (str_store_string, s2, "@ Calradia is full of opportunities for an enterprising trader to make a great deal of coin. .^^Your trade skill has increased by 1."),
+         (str_store_string, s2, "@ There is no shortage of ways to make a fortune in Calradia, provided one knows where to look, when to buy, and when to sell. Of course, it helps to survive long enough to enjoy the profits.^^Your trade skill has increased by 1."),
        (else_try),
          (eq, "$g_player_reading_book", "itm_book_weapon_mastery"),
          (troop_raise_skill, "trp_player", "skl_weapon_master", 1),
-         (str_store_string, s2, "@ The people of Calradia employ a vast and diverse assortment of weapons and armours, and knowing how to use them will serve you well in the battles to come. The first lesson? Stick them with the pointy end.^^Your weapon master skill has increased by 1."),
+         (str_store_string, s2, "@ The people of Calradia employ a vast assortment of weapons and armour, and knowing how to use them will serve you well in the battles to come. The first lesson? Stick them with the pointy end.^^Your weapon master skill has increased by 1."),
        (else_try),
          (eq, "$g_player_reading_book", "itm_book_engineering"),
          (troop_raise_skill, "trp_player", "skl_engineer", 1),
-         (str_store_string, s2, "@ From simple ladders used to scale castle walls, to the complex forms of trebuchets, catapults, and siege towers, understanding the principles of mechanical design will prove useful in war and peace alike.^^Your engineer skill has increased by 1."),
+         (str_store_string, s2, "@ From the simple ladders used to scale castle walls, to the complex forms of trebuchets, catapults, and siege towers, understanding the principles of mechanical design will prove particularly useful in not being crushed to death under a poorly-built siege tower, among other helpful things.^^Your engineer skill has increased by 1."),
        (try_end),
        
        (unlock_achievement, ACHIEVEMENT_BOOK_WORM),

@@ -2,8 +2,8 @@ import string
 import types
 
 from process_common import *
-from header_common import *
-from header_operations import *
+from headers.header_common import *
+from headers.header_operations import *
 
 from module_strings import *
 from module_skills import *

@@ -1,5 +1,5 @@
-from header_common import *
-from header_skills import *
+from headers.header_common import *
+from headers.header_skills import *
 
 ####################################################################################################################
 #  Each skill contains the following fields:

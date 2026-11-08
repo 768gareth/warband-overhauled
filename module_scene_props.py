@@ -1,9 +1,9 @@
 # -*- coding: cp1252 -*-
-from header_common import *
-from header_scene_props import *
-from header_operations import *
-from header_triggers import *
-from header_sounds import *
+from headers.header_common import *
+from headers.header_scene_props import *
+from headers.header_operations import *
+from headers.header_triggers import *
+from headers.header_sounds import *
 from module_constants import *
 import string
 

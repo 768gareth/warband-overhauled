@@ -1,4 +1,4 @@
-from header_skins import *
+from headers.header_skins import *
 from ID_particle_systems import *
 ####################################################################################################################
 #  Each skin record contains the following fields:

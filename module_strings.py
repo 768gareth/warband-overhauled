@@ -250,18 +250,18 @@ strings = [
   ("cant_use_inventory_tutorial","Can't access inventory in the training camp."),
   ("1_denar", "1 denar"),
   ("reg1_denars", "{reg1} denars"),
-  ("january_reg1_reg2", "Day {reg1}, First Moon, {reg2}"),
-  ("february_reg1_reg2", "Day {reg1}, Second Moon, {reg2}"),
-  ("march_reg1_reg2", "Day {reg1}, Third Moon, {reg2}"),
-  ("april_reg1_reg2", "Day {reg1}, Fourth Moon, {reg2}"),
-  ("may_reg1_reg2", "Day {reg1}, Fifth Moon, {reg2}"),
-  ("june_reg1_reg2", "Day {reg1}, Sixth Moon, {reg2}"),
-  ("july_reg1_reg2", "Day {reg1}, Seventh Moon, {reg2}"),
-  ("august_reg1_reg2", "Day {reg1}, Eighth Moon, {reg2}"),
-  ("september_reg1_reg2", "Day {reg1}, Ninth Moon, {reg2}"),
-  ("october_reg1_reg2", "Day {reg1}, Tenth Moon, {reg2}"),
-  ("november_reg1_reg2", "Day {reg1}, Eleven Moon, {reg2}"),
-  ("december_reg1_reg2", "Day {reg1}, Twelfth Moon, {reg2}"),
+  ("january_reg1_reg2", "{reg1} First Moon, {reg2}"),
+  ("february_reg1_reg2", "{reg1} Second Moon, {reg2}"),
+  ("march_reg1_reg2", "{reg1} Third Moon, {reg2}"),
+  ("april_reg1_reg2", "{reg1} Fourth Moon, {reg2}"),
+  ("may_reg1_reg2", "{reg1} Fifth Moon, {reg2}"),
+  ("june_reg1_reg2", "{reg1} Sixth Moon, {reg2}"),
+  ("july_reg1_reg2", "{reg1} Seventh Moon, {reg2}"),
+  ("august_reg1_reg2", "{reg1} Eighth Moon, {reg2}"),
+  ("september_reg1_reg2", "{reg1} Ninth Moon, {reg2}"),
+  ("october_reg1_reg2", "{reg1} Tenth Moon, {reg2}"),
+  ("november_reg1_reg2", "{reg1} Eleven Moon, {reg2}"),
+  ("december_reg1_reg2", "{reg1}, Twelfth Moon, {reg2}"),
   
 ##  ("you_approach_town","You approach the town of "),
 ##  ("you_are_in_town","You are in the town of "),
@@ -4339,7 +4339,58 @@ We apologize sincerely if you contributed your suggestions and feedback but were
   ("npc16_1","-Good with throwing and 1h^-Poor with 2h and crossbows"),
   #INVASION MODE END
 
-  # CUSTOM STRINGS
+  # CALRADIA OVERHAULED STRINGS
+
+  # Diplomacy
   ("lord_indicted_dialog_approach_later", "I will consider your offer. We can discuss this another time."),
+
+  # Book lore
+  ("book_tactics_lore", "."),
+
+  # Traveller rumours
+
+  # Traveller lore
+  ("traveller_lore_1", "The Vale of Uxkhal is said to be the most fertile region in all of Calradia. Wheat, oats, and barley are grown in great abundance there, alongside many other crops."),
+  ("traveller_lore_2", "Centuries ago, the town of Praven served as the capital of the Calradic Empire, from which the Emperors ruled for nearly five hundred years before their fall. Back then, it was known as Pravend, and before that, Paravenos. It is also known for the ales it produces, using grains and barley imported from Uxkhal."),
+  ("traveller_lore_3", "The Kingdom of Rhodoks and the Kingdom of Swadia share a common ancestor in the Kingdom of Vlandia. The Vlandians achieved independence from the Calradic Empire around four hundred years ago, during the instability of the Second Interregnum. They controlled much of the south-west of Calradia, before splitting into the kingdoms of the Rhodoks to the south, and the Swadians to the west, after a short but vicious civil war."),
+  ("traveller_lore_4", "The sources of River Cammarus - named for the Old Calradic word for 'lobster' - begin within the Vale of Uxkhal, and flow westwards along the border between the Kingdom of Swadia, and the Kingdom of the Rhodoks."),
+  ("traveller_lore_5", "."),
+  ("traveller_lore_6", "."),
+  ("traveller_lore_7", "."),
+  ("traveller_lore_8", "."),
+  ("traveller_lore_9", "."),
+  ("traveller_lore_10", "."),
+  ("traveller_lore_11", "."),
+  ("traveller_lore_12", "."),
+  ("traveller_lore_13", "."),
+  ("traveller_lore_14", "."),
+  ("traveller_lore_15", "."),
+  ("traveller_lore_16", "."),
+  ("traveller_lore_17", "."),
+  ("traveller_lore_18", "."),
+
+  # Town descriptors
+  ("town_1_descriptor", "."),   # Sargoth
+  ("town_2_descriptor", "."),   # Tihr
+  ("town_3_descriptor", "."),   # Veluca
+  ("town_4_descriptor", "."),   # Suno
+  ("town_5_descriptor", "."),   # Jelkala
+  ("town_6_descriptor", "Praven was founded in 6 RC, as a colony of the Calradic Empire. It is the largest and most populous town of central Calradia, and has served as a centre of political power for over a thousand years, from the Calradic Empire, to the Vlandians, to the Kingdom of Swadia."),   # Praven
+  ("town_7_descriptor", "Uxkhal was founded in 904 RC, during the era of the Kingdom of Vlandia, between the headwaters of the River Cammarus. Uxkhal is considered to be one of the wealthiest towns in Calradia, owing to the fertile soil, bountiful forests, and excellent access to trade."),   # Uxkhal
+  ("town_8_descriptor", "."),   # Reyvadin
+  ("town_9_descriptor", "."),   # Khudan
+  ("town_10_descriptor", "."),  # Tulga
+  ("town_11_descriptor", "."),  # Curaw
+  ("town_12_descriptor", "."),  # Wercheg
+  ("town_13_descriptor", "."),  # Rivacheg
+  ("town_14_descriptor", "."),  # Halmar
+  ("town_15_descriptor", "."),  # Yalen
+  ("town_16_descriptor", "."),  # Dhirim
+  ("town_17_descriptor", "."),  # Ichamur
+  ("town_18_descriptor", "."),  # Narra
+  ("town_19_descriptor", "Founded in 8 AC, the town of Shariz was the first settlement of the Calradic Empire, and served as their first capital for several centuries, until the Decree of Paravenos moved the centre of power to Paravenos (Praven) in 191RC. It was once known as Charasea, but was renamed Shariz several centuries ago, for the nearby Bay of Shariz."),  # Shariz
+  ("town_20_descriptor", "."),  # Durquba
+  ("town_21_descriptor", "."),  # Ahmerrad
+  ("town_22_descriptor", "."),  # Bariyye
   
 ]

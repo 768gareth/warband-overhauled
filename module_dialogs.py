@@ -1,11 +1,11 @@
 # -*- coding: cp1254 -*-
-from header_common import *
-from header_dialogs import *
-from header_operations import *
-from header_parties import *
-from header_item_modifiers import *
-from header_skills import *
-from header_triggers import *
+from headers.header_common import *
+from headers.header_dialogs import *
+from headers.header_operations import *
+from headers.header_parties import *
+from headers.header_item_modifiers import *
+from headers.header_skills import *
+from headers.header_triggers import *
 from ID_troops import *
 from ID_party_templates import *
 
@@ -20276,7 +20276,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
 
   [anyone, "start", [(is_between, "$g_talk_troop", tavern_travelers_begin, tavern_travelers_end),
                      ],
-   "Greetings, {playername}.", "tavern_traveler_talk", [(assign, "$traveler_land_asked", 0)]],
+   "Greetings, {playername}. Are you looking for some information?", "tavern_traveler_talk", [(assign, "$traveler_land_asked", 0)]],
 
 
 
@@ -20436,9 +20436,6 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
 		(str_store_party_name, s11, "str_prisoner_at_large"),
 	 (try_end),
      ]],
-  
-  [anyone|plyr, "tavern_traveler_talk", [],
-   "Farewell.", "close_window", []],
 
   [anyone, "start", [(is_between, "$g_talk_troop", tavern_travelers_begin, tavern_travelers_end),
                      (party_get_slot, ":info_faction", "$g_encountered_party", slot_center_traveler_info_faction),
@@ -20459,16 +20456,97 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
   [anyone, "tavern_traveler_continue", [],
    "Well, that's all I can tell you. Good bye.", "close_window", [(troop_remove_gold, "trp_player", 100),]],
 
+  # Pay 10 denars to hear a random rumour about Calradia.
+  [anyone|plyr, "tavern_traveler_talk",
+    [
+      (store_troop_gold, ":cur_gold", "trp_player"),
+      (ge, ":cur_gold", 10),
+    ], 
+    "Have you heard any rumours of interest to myself? (10 denars)", "tavern_traveler_offer_rumour",
+    [
+      (troop_remove_gold, "trp_player", 10),
+    ]
+  ],
+
+  # Pay 10 denars to hear a random snippet of Calradic lore.
+  [anyone|plyr, "tavern_traveler_talk",
+    [
+      (store_troop_gold, ":cur_gold", "trp_player"),
+      (ge, ":cur_gold", 10),
+    ], 
+    "Can you tell me something interesting about this land? (10 denars)", "tavern_traveler_offer_lore",
+    [
+      (troop_remove_gold, "trp_player", 10),
+    ]
+  ],
+
+  # Give the player a rumour about Calradia.
+  [anyone, "tavern_traveler_offer_rumour",
+    [
+      
+    ], 
+    "[MESSAGE WORK IN PROGRESS - RUMOUR]", "tavern_traveler_talk",
+    [
+      
+    ]
+  ],
+
+  # Give the player a lore snippet about Calradia.
+  [anyone, "tavern_traveler_offer_lore",
+    [
+      
+    ], 
+    "[MESSAGE WORK IN PROGRESS - LORE]", "tavern_traveler_talk",
+    [
+      
+    ]
+  ],
+
+  [anyone|plyr, "tavern_traveler_talk", [],
+   "Farewell.", "close_window", []],
+
 #Tavern Talk (with book sellers)
-  [anyone, "start", [(is_between, "$g_talk_troop", tavern_booksellers_begin, tavern_booksellers_end),
-                     ],
-   "Good day {sir/madam}, will you be looking at my books?", "bookseller_talk", []],
+  [anyone, "start", [(is_between, "$g_talk_troop", tavern_booksellers_begin, tavern_booksellers_end),],
+   "Good day {sir/madam}, would you be interested in buying any books today?", "bookseller_talk", []],
+  
+  # Dialogue options.
   [anyone|plyr, "bookseller_talk", [], "Yes. Show me what you have for sale.", "bookseller_buy", []],
+  [anyone|plyr,"bookseller_talk", [], "Do you have any other books available?", "bookseller_find_associate",[]],
+  [anyone|plyr,"bookseller_talk", [], "Nothing. Thanks.", "close_window",[]],
    
-  [anyone,"bookseller_buy", [], "Of course {sir/madam}.", "book_trade_completed",[[change_screen_trade]]],
+  # Buying books dialogue.
+  [anyone,"bookseller_buy", [], "Of course, {sir/madam}.", "book_trade_completed",[[change_screen_trade]]],
   [anyone,"book_trade_completed", [], "Anything else?", "bookseller_talk",[]],
 
-  [anyone|plyr,"bookseller_talk", [], "Nothing. Thanks.", "close_window",[]],
+  # Finding the other bookseller's location.
+  [anyone, "bookseller_find_associate",
+  [
+      (try_begin),
+          (eq, "$g_talk_troop", "trp_tavern_bookseller_1"),
+          (assign, ":other_merchant", "trp_tavern_bookseller_2"),
+      (else_try),
+          (eq, "$g_talk_troop", "trp_tavern_bookseller_2"),
+          (assign, ":other_merchant", "trp_tavern_bookseller_1"),
+      (try_end),
+
+      # Retrieve the associate's custom name.
+      (str_store_troop_name, s1, ":other_merchant"),
+
+      # Retrieve the associate's current town.
+      (call_script, "script_get_book_merchant_location", ":other_merchant"),
+      (assign, ":merchant_location", reg0),
+
+      (try_begin),
+          (ge, ":merchant_location", towns_begin),
+          (str_store_party_name, s2, ":merchant_location"),
+      (else_try),
+          (str_store_string, s2, "@an unknown location"),
+      (try_end),
+  ],
+  "If my current selection does not satisfy you, {sir/madam}, you might wish to speak with my associate, {s1}. I believe that he can currently be found in {s2}.",
+  "bookseller_talk", []],
+
+  
    
 
 

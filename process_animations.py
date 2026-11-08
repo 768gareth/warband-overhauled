@@ -1,5 +1,5 @@
 import string
-from header_common import *
+from headers.header_common import *
 from module_info import *
 from module_animations import *
 from process_common import *

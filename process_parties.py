@@ -1,5 +1,5 @@
 import types
-from header_game_menus import *
+from headers.header_game_menus import *
 from module_info import *
 from module_game_menus import *
 from module_parties import *

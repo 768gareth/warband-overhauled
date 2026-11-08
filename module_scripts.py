@@ -1,17 +1,17 @@
 # -*- coding: cp1254 -*-
-from header_common import *
-from header_operations import *
+from headers.header_common import *
+from headers.header_operations import *
 from module_constants import *
 from module_constants import *
-from header_parties import *
-from header_skills import *
-from header_mission_templates import *
-from header_items import *
-from header_triggers import *
-from header_terrain_types import *
-from header_music import *
-from header_map_icons import *
-from header_presentations import *
+from headers.header_parties import *
+from headers.header_skills import *
+from headers.header_mission_templates import *
+from headers.header_items import *
+from headers.header_triggers import *
+from headers.header_terrain_types import *
+from headers.header_music import *
+from headers.header_map_icons import *
+from headers.header_presentations import *
 from ID_animations import *
 
 
@@ -32387,6 +32387,21 @@ scripts = [
 
 	 
      ]),
+
+  # Retrieves a given book merchant's location.
+  ("get_book_merchant_location",
+  [
+      (store_script_param, ":merchant_troop", 1),
+
+      (assign, ":merchant_location", -1),
+
+      (try_for_range, ":town_no", towns_begin, towns_end),
+          (party_slot_eq, ":town_no", slot_center_tavern_bookseller, ":merchant_troop"),
+          (assign, ":merchant_location", ":town_no"),
+      (try_end),
+
+      (assign, reg0, ":merchant_location"),
+  ]),
      
   #script_update_tavern_minstels
   # INPUT: none
