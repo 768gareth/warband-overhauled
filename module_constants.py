@@ -314,7 +314,7 @@ slot_party_last_in_home_center         = 69 #used for AI
 slot_party_leader_last_courted         = 70 #used for AI
 slot_party_last_in_any_center          = 71 #used for AI
 
-
+slot_center_siege_with_battering_ram = 72
 
 slot_castle_exterior    = slot_town_center
 
@@ -1590,8 +1590,8 @@ training_gound_trainers_end      = "trp_ransom_broker_1"
 town_walkers_begin = "trp_town_walker_1"
 town_walkers_end = "trp_village_walker_1"
 
-village_walkers_begin = "trp_village_walker_1"
-village_walkers_end   = "trp_spy_walker_1"
+village_walkers_begin = "trp_swadian_village_walker_1"
+village_walkers_end   = "trp_swadian_court_nobleman"
 
 spy_walkers_begin = "trp_spy_walker_1"
 spy_walkers_end = "trp_tournament_master"

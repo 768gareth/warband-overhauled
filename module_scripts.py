@@ -507,6 +507,8 @@ scripts = [
 	  (call_script, "script_give_center_to_faction_aux", "p_town_20", "fac_kingdom_6"),
 	  (call_script, "script_give_center_to_faction_aux", "p_town_21", "fac_kingdom_6"),
 	  (call_script, "script_give_center_to_faction_aux", "p_town_22", "fac_kingdom_6"),
+    (call_script, "script_give_center_to_faction_aux", "p_town_23", "fac_kingdom_4"),
+    (call_script, "script_give_center_to_faction_aux", "p_town_24", "fac_kingdom_5"),
 	  
       (call_script, "script_give_center_to_faction_aux", "p_castle_1", "fac_kingdom_5"),
       (call_script, "script_give_center_to_faction_aux", "p_castle_2", "fac_kingdom_3"),
@@ -619,7 +621,8 @@ scripts = [
 	  (party_set_slot, "p_castle_15", slot_center_ex_faction, "fac_kingdom_1"), #swadians claim rhodok-held ergelon
     (party_set_slot, "p_castle_32", slot_center_ex_faction, "fac_kingdom_1"), #swadians claim nord-held Knudarr Castle
     (party_set_slot, "p_castle_37", slot_center_ex_faction, "fac_kingdom_1"), #swadians claim vaegir-held Dramug Castle
-	  (party_set_slot, "p_castle_22", slot_center_ex_faction, "fac_kingdom_1"), #swadians claim khergit-held unuzdaq	  	 
+	  (party_set_slot, "p_castle_22", slot_center_ex_faction, "fac_kingdom_1"), #swadians claim khergit-held unuzdaq	  	
+    (party_set_slot, "p_town_23", slot_center_ex_faction, "fac_kingdom_1"), #swadians claim nord-held Alban	  	 
 
 	  (party_set_slot, "p_castle_46", slot_center_ex_faction, "fac_kingdom_5"), #rhodoks claim sarranid-held weyyah
     (party_set_slot, "p_town_7", slot_center_ex_faction, "fac_kingdom_5"), #rhodoks claim Swadian-held Uxkhal

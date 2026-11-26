@@ -87,7 +87,7 @@ special_troops = [
    def_attrib|level(1),wp(50),knows_common,khergit_face_old_1, khergit_face_older_2],
 
   # Kingdom of Nords
-  ["nord_court_skald","Nord Court Skald","Nord Court Skald",tf_guarantee_boots|tf_guarantee_armor,0,0,fac_commoners,
+  ["nord_court_skald","Nord Court Skald","Nord Court Skalds",tf_guarantee_boots|tf_guarantee_armor,0,0,fac_commoners,
    [itm_leather_boots, itm_hide_boots, itm_blue_tunic, itm_lyre, itm_lute],
    def_attrib|level(1),wp(50),knows_common,nord_face_middle_1, nord_face_old_2],
 

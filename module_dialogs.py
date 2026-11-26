@@ -20456,51 +20456,37 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
   [anyone, "tavern_traveler_continue", [],
    "Well, that's all I can tell you. Good bye.", "close_window", [(troop_remove_gold, "trp_player", 100),]],
 
-  # Pay 10 denars to hear a random rumour about Calradia.
-  [anyone|plyr, "tavern_traveler_talk",
-    [
-      (store_troop_gold, ":cur_gold", "trp_player"),
-      (ge, ":cur_gold", 10),
-    ], 
-    "Have you heard any rumours of interest to myself? (10 denars)", "tavern_traveler_offer_rumour",
-    [
-      (troop_remove_gold, "trp_player", 10),
-    ]
-  ],
+  # TRAVELLER - 
 
-  # Pay 10 denars to hear a random snippet of Calradic lore.
-  [anyone|plyr, "tavern_traveler_talk",
-    [
-      (store_troop_gold, ":cur_gold", "trp_player"),
-      (ge, ":cur_gold", 10),
-    ], 
-    "Can you tell me something interesting about this land? (10 denars)", "tavern_traveler_offer_lore",
-    [
-      (troop_remove_gold, "trp_player", 10),
-    ]
-  ],
+  # TRAVELLER - TOURNAMENT INFO
+  [anyone|plyr, "tavern_traveler_talk", [], "Are there any tournaments taking place soon?", "traveller_tournament_info", []],
+  [anyone,"traveller_tournament_info", [], "{reg2?There are no tournaments taking place at the moment.:{reg1?If you're looking to earn some coin, tournaments are:a tournament is} being held at {s15}. If you hurry, you should be able to join the competitors before it begins.}", "tavern_traveler_talk",
+   [
+       (assign, ":num_tournaments", 0),
+       (try_for_range_backwards, ":town_no", towns_begin, towns_end),
+         (party_slot_ge, ":town_no", slot_town_has_tournament, 1),
+         (val_add, ":num_tournaments", 1),
+         (try_begin),
+           (eq, ":num_tournaments", 1),
+           (str_store_party_name, s15, ":town_no"),
+         (else_try),
+           (str_store_party_name, s16, ":town_no"),
+           (eq, ":num_tournaments", 2),
+           (str_store_string, s15, "@{s16} and {s15}"),
+         (else_try),
+           (str_store_string, s15, "@{!}{s16}, {s15}"),
+         (try_end),
+       (try_end),
+       (try_begin),
+         (eq, ":num_tournaments", 0),
+         (assign, reg2, 1),
+       (else_try),
+         (assign, reg2, 0),
+         (store_sub, reg1, ":num_tournaments", 1),
+       (try_end),
+   ]],
 
-  # Give the player a rumour about Calradia.
-  [anyone, "tavern_traveler_offer_rumour",
-    [
-      
-    ], 
-    "[MESSAGE WORK IN PROGRESS - RUMOUR]", "tavern_traveler_talk",
-    [
-      
-    ]
-  ],
-
-  # Give the player a lore snippet about Calradia.
-  [anyone, "tavern_traveler_offer_lore",
-    [
-      
-    ], 
-    "[MESSAGE WORK IN PROGRESS - LORE]", "tavern_traveler_talk",
-    [
-      
-    ]
-  ],
+  
 
   [anyone|plyr, "tavern_traveler_talk", [],
    "Farewell.", "close_window", []],
@@ -20543,7 +20529,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
           (str_store_string, s2, "@an unknown location"),
       (try_end),
   ],
-  "If my current selection does not satisfy you, {sir/madam}, you might wish to speak with my associate, {s1}. I believe that he can currently be found in {s2}.",
+  "If my current selection does not satisfy you, {sir/madam}, you might wish to speak with my associate, {s1}. I believe that they can currently be found in {s2}.",
   "bookseller_talk", []],
 
   
@@ -24679,7 +24665,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
   [anyone|plyr,"arena_master_talk", [(eq, "$arena_tournaments_asked", 0)], "Will there be a tournament in nearby towns soon?", "arena_master_ask_tournaments",[(assign, "$arena_tournaments_asked", 1)]],
   [anyone|plyr,"arena_master_talk", [], "I need to leave now. Good bye.", "close_window",[]],
 
-  [anyone,"arena_master_ask_tournaments", [], "{reg2?There won't be any tournaments any time soon.:{reg1?Tournaments are:A tournament is} going to be held at {s15}.}", "arena_master_talk",
+  [anyone,"arena_master_ask_tournaments", [], "{reg2?There are no tournaments taking place at the moment.:{reg1?If you're looking to earn some coin, tournaments are:A tournament is} being held at {s15}.}", "arena_master_talk",
    [
        (assign, ":num_tournaments", 0),
        (try_for_range_backwards, ":town_no", towns_begin, towns_end),
@@ -25315,12 +25301,12 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
 ##                     ], "Stay away beggar!", "close_window",[]],
   
   [anyone,"start", [(eq, "$talk_context", 0),
-                    (is_between,"$g_talk_troop", 1082, 1093 + 1),
+                    (is_between,"$g_talk_troop", village_walkers_begin, village_walkers_end),
                     (party_slot_eq, "$current_town", slot_town_lord, "trp_player"),
                      ], "My {lord/lady}?", "town_dweller_talk",[(assign, "$welfare_inquired",0),(assign, "$rumors_inquired",0),(assign, "$info_inquired",0)]],
 
   [anyone,"start", [(eq, "$talk_context", 0),
-                    (is_between,"$g_talk_troop", 1082, 1093 + 1),
+                    (is_between,"$g_talk_troop", village_walkers_begin, village_walkers_end),
                      ], "Good day, {sir/madam}.", "town_dweller_talk",[(assign, "$welfare_inquired", 0),(assign, "$rumors_inquired",0),(assign, "$info_inquired",0)]],
 
   [anyone|plyr,"town_dweller_talk", [(check_quest_active, "qst_hunt_down_fugitive"),

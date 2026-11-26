@@ -76,7 +76,7 @@ bandit_troops = [
    def_attrib|level(23),wp(90),knows_common|knows_power_draw_2,rhodok_face_old_1, rhodok_face_older_2],
 
     # Miscellaneous Bandits - Used to fill out bandit parties with additional units.
-    ["looter","Looter","Looters",0,0,0,fac_outlaws,
+    ["looter","Looter","Looters",tf_guarantee_armor|tf_guarantee_boots,0,0,fac_outlaws,
    [itm_hatchet,itm_club,itm_butchering_knife,itm_falchion,itm_rawhide_coat,itm_stones,itm_nomad_armor,itm_nomad_armor,itm_woolen_cap,itm_woolen_cap,itm_nomad_boots,itm_wrapping_boots],
    def_attrib|level(4),wp(20),knows_common,bandit_face1, bandit_face2],
 
